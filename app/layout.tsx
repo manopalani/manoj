@@ -74,7 +74,7 @@ export default function RootLayout({
         />
       </head>
       <body className={`${inter.variable} ${firaCode.variable} font-sans antialiased`}>
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           {children}
         </ThemeProvider>
       </body>

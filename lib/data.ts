@@ -12,13 +12,13 @@ export const personalInfo = {
   name: "Manoj P",
   title: "Full-Stack Developer",
   tagline: "Building scalable web experiences with clean code & creative thinking.",
-  email: "manoj.p@email.com", // [EDIT] your email
-  phone: "+91 00000 00000", // [EDIT] your phone
+  email: "mail08.mano@gmail.com", // [EDIT] your email
+  phone: "+91 6379455598", // [EDIT] your phone
   location: "Tamil Nadu, India",
   linkedin: "https://www.linkedin.com/in/manoj-p-b75860261/",
-  github: "https://github.com/manojp", // [EDIT] your GitHub
-  website: "https://manojp.dev", // [EDIT] your website
-  resumeUrl: "/resume.pdf", // [EDIT] place resume in /public/
+  github: "https://github.com/manopalani", // [EDIT] your GitHub
+  website: "https://manoj-eosin.vercel.app/", // [EDIT] your website
+  resumeUrl: "/resume-manoj.pdf", // [EDIT] place resume in /public/
   about: `I'm a passionate Full-Stack Developer with a strong focus on building
     modern, performant, and user-centric web applications. I thrive at the
     intersection of design and engineering — crafting beautiful interfaces
@@ -27,10 +27,10 @@ export const personalInfo = {
     in full-stack development, contribute to innovative products, and grow
     alongside a talented team that values clean code, continuous learning,
     and real-world impact.`,
-  avatar: "/avatar.png", // [EDIT] add your photo to /public/
+  avatar: "/mano.jpg", // [EDIT] add your photo to /public/
   stats: {
-    experience: "2+",
-    projects: "15+",
+    experience: "3+",
+    projects: "16+",
     technologies: "20+",
     certifications: "4+",
   },
@@ -71,19 +71,19 @@ export const skills: Skill[] = [
 export const experiences: Experience[] = [
   {
     id: "exp-1",
-    company: "Your Company Name", // [EDIT]
+    company: "Cholan Tours pvt.ltd", // [EDIT]
     role: "Full-Stack Developer",
-    duration: "Jan 2024 – Present",
-    startDate: "2024-01",
+    duration: "Jun 2025 – Present",
+    startDate: "2025-06",
     endDate: "Present",
     location: "Tamil Nadu, India",
     description: [
-      "Developed and maintained full-stack web applications using React, Node.js, and MongoDB.",
+      "Developed and maintained full-stack web applications using React, next.js, laravel, and MySql.",
       "Collaborated with cross-functional teams to deliver features on time and with high quality.",
       "Improved application performance by 30% through code optimization and lazy loading strategies.",
       "Implemented RESTful APIs consumed by web and mobile clients.",
     ],
-    technologies: ["React", "Node.js", "MongoDB", "TypeScript", "Tailwind CSS"],
+    technologies: ["React", "Next.js", "laravel", "MySql", "TypeScript", "Tailwind CSS"],
     achievements: [
       "Reduced page load time by 35% by implementing code splitting.",
       "Led migration of legacy codebase to TypeScript.",
